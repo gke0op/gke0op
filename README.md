@@ -1,4 +1,4 @@
-# `gke0op`
+# `MrBareMetal`
 
 **Bare-metal systems, GPU shaders, and verifiable pipelines.**  
 Building close to the hardware with zero-bloat Zig 0.17, Apple Metal, x86-64 FASM, and Typst.
