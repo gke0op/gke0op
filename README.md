@@ -1,25 +1,34 @@
 # `gke0op`
 
-**Bare-metal systems, GPU shaders, and verifiable pipelines.**  
+**Bare-metal systems, GPU shaders, edge LLM inference, and verifiable pipelines.**  
 Building close to the hardware with Zig 0.17, Apple Metal, x86-64 FASM, and Typst.
 
 <table>
   <tr>
-    <td align="center" width="33%">
+    <td align="center" width="50%">
+      <a href="https://github.com/gke0op/janus">
+        <img src="https://raw.githubusercontent.com/gke0op/janus/main/docs/janus-m3-8gb.png" alt="Janus — 27B Hybrid Qwen on 8 GB Apple M3 (1.61–2.75 tok/s, zero swap)" width="100%" />
+      </a>
+      <br />
+      <strong><a href="https://github.com/gke0op/janus">Janus</a></strong> · <code>Zig 0.17 · Metal · 27B on 8 GB RAM</code>
+    </td>
+    <td align="center" width="50%">
       <a href="https://github.com/gke0op/argus">
         <img src="https://raw.githubusercontent.com/gke0op/argus/main/docs/media/cygnus-a.png" alt="Argus — Relativistic Quasar Live Wallpaper" width="100%" />
       </a>
       <br />
       <strong><a href="https://github.com/gke0op/argus">Argus</a></strong> · <code>Zig 0.17 · Metal</code>
     </td>
-    <td align="center" width="33%">
+  </tr>
+  <tr>
+    <td align="center" width="50%">
       <a href="https://github.com/gke0op/metalbar">
         <img src="https://raw.githubusercontent.com/gke0op/metalbar/main/docs/hud_blueprint_vram.png" alt="MetalBar — 38.5 KiB x86-64 FASM Taskbar HUD" width="100%" />
       </a>
       <br />
-      <strong><a href="https://github.com/gke0op/metalbar">MetalBar</a></strong> · <code>x86-64 FASM</code>
+      <strong><a href="https://github.com/gke0op/metalbar">MetalBar</a></strong> · <code>x86-64 FASM · 38.5 KiB</code>
     </td>
-    <td align="center" width="33%">
+    <td align="center" width="50%">
       <a href="https://gke0op.github.io/verifiable-editorial-skills/">
         <img src="https://raw.githubusercontent.com/gke0op/verifiable-editorial-skills/main/assets/social_preview.png" alt="vedit — Verifiable Editorial PDF Harness" width="100%" />
       </a>
@@ -33,6 +42,7 @@ Building close to the hardware with Zig 0.17, Apple Metal, x86-64 FASM, and Typs
 
 | Project | Stack | What It Does | Live / Release |
 | :--- | :--- | :--- | :--- |
+| **[Janus](https://github.com/gke0op/janus)** | `Zig 0.17` · `Metal` | 910 KiB streaming engine running 27B hybrid Qwen models on 8 GB Apple Silicon at 1.61–2.75 tok/s, 2.6 GiB footprint, zero swap, bit-exact greedy parity. | [`v0.1.0`](https://github.com/gke0op/janus/releases/tag/v0.1.0) |
 | **[Argus](https://github.com/gke0op/argus)** | `Zig 0.17` · `Metal` | Hot-reloaded macOS live wallpapers written as Zig or Metal shader files, relativistic quasar, and ARGUS-BENCH for AI models. | [Playground](https://gke0op.github.io/argus/) · [`v0.1.9`](https://github.com/gke0op/argus/releases/tag/v0.1.9) |
 | **[MetalBar](https://github.com/gke0op/metalbar)** | `x86-64 FASM` | 38.5 KiB Windows 11 taskbar telemetry bar, oscilloscope HUD, per-process VRAM monitor, and 5-minute history recorder across 4 OS DLLs. | [`v3.0.2`](https://github.com/gke0op/metalbar/releases/tag/v3.0.2) |
 | **[vedit](https://github.com/gke0op/verifiable-editorial-skills)** | `Zig 0.17` · `Typst` | Verifiable editorial PDF generation and post-render audit harness in Zig and Typst (`verifiable-editorial-skills`). | [Gallery](https://gke0op.github.io/verifiable-editorial-skills/) · [`v0.7.0`](https://github.com/gke0op/verifiable-editorial-skills/releases/tag/v0.7.0) |
