@@ -45,7 +45,6 @@ Building close to the hardware with Zig 0.17, Apple Metal, x86-64 FASM, and Typs
 
 - **[gr0b](https://github.com/gke0op/gr0b)** — Persistent, graph-backed shared memory for AI agents
 - **[scalable-eval-aar](https://github.com/gke0op/scalable-eval-aar)** — Adversarial evaluation framework for detecting gaming in automated alignment research
-- **[Waterboarder](https://github.com/gke0op/Waterboarder)** — Semantic truth extractor for LLM workflows
 
 ---
 
