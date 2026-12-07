@@ -53,7 +53,7 @@ Building close to the hardware with Zig 0.17, Apple Metal, x86-64 FASM, and Typs
 
 ### Research & Agent Tooling
 
-- **[gr0b](https://github.com/gke0op/gr0b)** — Persistent, graph-backed shared memory for AI agents
+- **[gr0b](https://github.com/gke0op/gr0b)** (`Zig 0.17` · `SQLite`) — Single-binary shared agent memory vault and structural code graph (82% top-5 file / 64% gold function on 407 unseen SWE-bench Verified issues, no LLM or embeddings)
 - **[scalable-eval-aar](https://github.com/gke0op/scalable-eval-aar)** — Adversarial evaluation framework for detecting gaming in automated alignment research
 
 ---
