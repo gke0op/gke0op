@@ -1,6 +1,6 @@
 # `gke0op`
 
-**Bare-metal systems, GPU shaders, edge LLM inference, and verifiable pipelines.**  
+**Bare-metal systems, compilers, GPU shaders, edge LLM inference, and verifiable pipelines.**  
 Building close to the hardware with Zig 0.17, Apple Metal, x86-64 FASM, and Typst.
 
 <table>
@@ -43,6 +43,7 @@ Building close to the hardware with Zig 0.17, Apple Metal, x86-64 FASM, and Typs
 | Project | Stack | What It Does | Live / Release |
 | :--- | :--- | :--- | :--- |
 | **[Janus](https://github.com/gke0op/janus)** | `Zig 0.17` · `Metal` | 910 KiB streaming engine running 27B hybrid Qwen models on 8 GB Apple Silicon at 1.61–2.75 tok/s, 2.6 GiB footprint, zero swap, bit-exact greedy parity. | [`v0.1.0`](https://github.com/gke0op/janus/releases/tag/v0.1.0) |
+| **[c2zig](https://github.com/gke0op/c2zig)** | `Zig 0.17` · `WASM` | Pure-Zig C-to-Zig 0.17 transpiler — one-shots SQLite 3.55.0 (`0.9994x` best vs `zig cc -O3`), Lua 5.4.7, and Zstd 1.5.7 into wrapper-free Zig and zero-import WebAssembly (`0.6170x` 7-engine native geomean). | [`v0.1.0`](https://github.com/gke0op/c2zig/releases/tag/v0.1.0) |
 | **[Argus](https://github.com/gke0op/argus)** | `Zig 0.17` · `Metal` | Hot-reloaded macOS live wallpapers written as Zig or Metal shader files, relativistic quasar, and ARGUS-BENCH for AI models. | [Playground](https://gke0op.github.io/argus/) · [`v0.1.9`](https://github.com/gke0op/argus/releases/tag/v0.1.9) |
 | **[MetalBar](https://github.com/gke0op/metalbar)** | `x86-64 FASM` | 38.5 KiB Windows 11 taskbar telemetry bar, oscilloscope HUD, per-process VRAM monitor, and 5-minute history recorder across 4 OS DLLs. | [`v3.0.2`](https://github.com/gke0op/metalbar/releases/tag/v3.0.2) |
 | **[vedit](https://github.com/gke0op/verifiable-editorial-skills)** | `Zig 0.17` · `Typst` | Verifiable editorial PDF generation and post-render audit harness in Zig and Typst (`verifiable-editorial-skills`). | [Gallery](https://gke0op.github.io/verifiable-editorial-skills/) · [`v0.7.0`](https://github.com/gke0op/verifiable-editorial-skills/releases/tag/v0.7.0) |
